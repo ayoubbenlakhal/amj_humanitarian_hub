@@ -1,107 +1,69 @@
-# React
+<p align="center">
+  <img src="public/amj.webp" width="144" alt="Association Ambition Jeunes">
+</p>
 
-A modern React-based project utilizing the latest frontend technologies and tools for building responsive web applications.
+# AMJ Maroc · Association Ambition Jeunes
 
-## 🚀 Features
+**Ensemble, pour le Maroc.**  
+**معاً من أجل المغرب**
 
-- **React 18** - React version with improved rendering and concurrent features
-- **Vite** - Lightning-fast build tool and development server
-- **Redux Toolkit** - State management with simplified Redux setup
-- **TailwindCSS** - Utility-first CSS framework with extensive customization
-- **React Router v6** - Declarative routing for React applications
-- **Data Visualization** - Integrated D3.js and Recharts for powerful data visualization
-- **Form Management** - React Hook Form for efficient form handling
-- **Animation** - Framer Motion for smooth UI animations
-- **Testing** - Jest and React Testing Library setup
+AMJ Maroc helps people discover volunteer projects in Morocco and find ways to participate. The public website is available in French and Arabic. The association’s management tools are in French.
 
-## 📋 Prerequisites
+## Explore the website
 
-- Node.js (v14.x or higher)
-- npm or yarn
+- Open **Explorer** to select a city on the map, filter projects by year, and follow their progress on the timeline.
+- Choose **Événements** to find upcoming activities. Use **Devenir bénévole** to prepare a message in your email app.
+- Switch between **Français** and **العربية** for a right-to-left Arabic layout.
 
-## 🛠️ Installation
+The site includes sample projects and illustrative photos. Turn off **Inclure les exemples** in Explorer to see figures for locally entered projects only.
 
-1. Install dependencies:
-   ```bash
-   npm install
-   # or
-   yarn install
-   ```
-   
-2. Start the development server:
-   ```bash
-   npm start
-   # or
-   yarn start
-   ```
+## Manage the association
 
-## 📁 Project Structure
+Open **Gestion** to sign in with the local administrator account.
 
-```
-react_app/
-├── public/             # Static assets
-├── src/
-│   ├── components/     # Reusable UI components
-│   ├── pages/          # Page components
-│   ├── styles/         # Global styles and Tailwind configuration
-│   ├── App.jsx         # Main application component
-│   ├── Routes.jsx      # Application routes
-│   └── index.jsx       # Application entry point
-├── .env                # Environment variables
-├── index.html          # HTML template
-├── package.json        # Project dependencies and scripts
-├── tailwind.config.js  # Tailwind CSS configuration
-└── vite.config.js      # Vite configuration
+| Section | What you can do |
+| --- | --- |
+| Vue d’ensemble | Review activity, impact by city, and reminders |
+| Projets | Track budgets, beneficiaries, and volunteer hours |
+| Agenda et présences | Schedule events and record attendance |
+| Cartes de membre | Create membership cards and check expiry dates |
+| Trésorerie | Record income, expenses, and annual dues in Moroccan dirhams (MAD) |
+
+## Run locally
+
+Use Node.js 20 or newer and npm. From the project directory, run the following commands.
+
+```sh
+npm install
+node amj-start.mjs
 ```
 
-## 🧩 Adding Routes
+On first launch, enter an administrator email and confirm a password of 12–256 characters. The terminal hides your password as you type. Open the local URL printed in the terminal, usually [localhost:5173](http://localhost:5173).
 
-To add new routes to the application, update the `Routes.jsx` file:
+For later sessions, run `node amj-start.mjs`. This starts both Vite and the local sign-in service. Running `npm start` starts Vite alone.
 
-```jsx
-import { useRoutes } from "react-router-dom";
-import HomePage from "pages/HomePage";
-import AboutPage from "pages/AboutPage";
+## Data and deployment
 
-const ProjectRoutes = () => {
-  let element = useRoutes([
-    { path: "/", element: <HomePage /> },
-    { path: "/about", element: <AboutPage /> },
-    // Add more routes as needed
-  ]);
+Projects, events, cards, and treasury entries are stored in the current browser. Use the same browser profile, hostname, and port to see your records. Changes do not automatically appear on other devices.
 
-  return element;
-};
-```
+The local sign-in screen controls access to the management interface. Anyone with access to the browser profile can still access its stored data. A shared deployment with private records needs server-side storage and access controls.
 
-## 🎨 Styling
+## Development
 
-This project uses Tailwind CSS for styling. The configuration includes:
+The frontend uses React, React Router, Vite, and Tailwind CSS. The local sign-in service runs on Node.js.
 
-- Forms plugin for form styling
-- Typography plugin for text styling
-- Aspect ratio plugin for responsive elements
-- Container queries for component-specific responsive design
-- Fluid typography for responsive text
-- Animation utilities
-
-## 📱 Responsive Design
-
-The app is built with responsive design using Tailwind CSS breakpoints.
-
-
-## 📦 Deployment
-
-Build the application for production:
-
-```bash
+```sh
+node tests/amj-explore.mjs
+node tests/amj-dashboard.mjs
+node tests/amj-agenda.mjs
+node tests/amj-tresorerie.mjs
+node tests/amj-auth.mjs
 npm run build
 ```
 
-## 🙏 Acknowledgments
+The build creates a static frontend in `dist/`. The local sign-in service runs separately.
 
-- Built with [Rocket.new](https://rocket.new)
-- Powered by React and Vite
-- Styled with Tailwind CSS
+## Guides
 
-Built with ❤️ on Rocket.new
+- [Administrator setup and password reset](AMJ-CONNEXION.md)
+- [Map, languages, and gallery customization](AMJ-EXPLORER.md)
