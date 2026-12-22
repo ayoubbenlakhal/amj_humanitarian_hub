@@ -1,6 +1,8 @@
+import { scrypt } from "node:crypto";
+import { promisify } from "node:util";
 import { createHmac, randomBytes, timingSafeEqual } from "node:crypto";
 
-export default action => (req, res) => {
+export default action => async (req, res) => {
   res.setHeader("Cache-Control", "private, no-store");
 
   const fail = code => res.status(code).json({ ok: false });
@@ -36,13 +38,23 @@ export default action => (req, res) => {
   if (action === "login") {
     const { email, password } = req.body || {};
 
-    if (typeof password !== "string" ||
-        !/^[a-f0-9]{64}$/.test(password) ||
-        !same(password, key) ||
+    const config = process.env.AMJ_LOGIN_HASH?.trim();
+    if (!/^[a-f0-9]{32}:[a-f0-9]{64}$/.test(config || ""))
+      return fail(503);
+
+    if (typeof password !== "string" || password.length > 256 ||
         typeof email !== "string" ||
         email.trim().toLowerCase() !== "ayohal@amj.ma")
       return fail(401);
 
+    const [salt, hash] = config.split(":");
+    const result = await promisify(scrypt)(
+      password.normalize("NFC"), salt, 32,
+      { N: 32768, r: 8, p: 3, maxmem: 67108864 }
+    );
+
+    if (!same(result.toString("hex"), hash))
+      return fail(401);
     token = randomBytes(32).toString("hex");
 
   } else if (action === "session") {
