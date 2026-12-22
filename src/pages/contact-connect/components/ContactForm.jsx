@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import Icon from '../../../components/AppIcon';
+import {useLocation} from 'react-router-dom';
 import Button from '../../../components/ui/Button';
 import Input from '../../../components/ui/Input';
 import Select from '../../../components/ui/Select';
@@ -16,8 +16,18 @@ const ContactForm = () => {
     urgency: 'normal',
     newsletter: false
   });
-  const [isSubmitting, setIsSubmitting] = useState(false);
-  const [submitStatus, setSubmitStatus] = useState(null);
+  const {search} = useLocation();
+  const form = React.useRef(null);
+  React.useEffect(() => {
+    const params = new URLSearchParams(search);
+    const category = params.get('type');
+    const subjects = {volunteer:'Devenir bénévole', donation:'Soutenir un projet', project:'Proposer un projet'};
+    if (!Object.hasOwn(subjects,category)) return;
+    const subject = [subjects[category],params.get('subject')].filter(Boolean).join(' — ');
+    setFormData(data=>({...data,category,subject}));
+    const frame = requestAnimationFrame(()=>form.current?.scrollIntoView({block:'start'}));
+    return ()=>cancelAnimationFrame(frame);
+  },[search]);
 
   const categoryOptions = [
     { value: 'volunteer', label: 'Bénévolat et engagement' },
@@ -51,79 +61,28 @@ const ContactForm = () => {
     }));
   };
 
-  const handleSubmit = async (e) => {
-    e?.preventDefault();
-    setIsSubmitting(true);
-    
-    // Simulate form submission
-    try {
-      await new Promise(resolve => setTimeout(resolve, 2000));
-      setSubmitStatus('success');
-      setFormData({
-        firstName: '',
-        lastName: '',
-        email: '',
-        phone: '',
-        subject: '',
-        category: '',
-        message: '',
-        urgency: 'normal',
-        newsletter: false
-      });
-    } catch (error) {
-      setSubmitStatus('error');
-    } finally {
-      setIsSubmitting(false);
-    }
-  };
-
-  if (submitStatus === 'success') {
-    return (
-      <section className="py-16 lg:py-24 bg-muted/30">
-        <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="bg-card rounded-2xl p-8 lg:p-12 shadow-card border border-border text-center">
-            <div className="w-20 h-20 bg-success/10 rounded-full flex items-center justify-center mx-auto mb-6">
-              <Icon name="CheckCircle" size={40} className="text-success" />
-            </div>
-            <h2 className="text-3xl font-heading font-bold text-foreground mb-4">
-              Message envoyé avec succès !
-            </h2>
-            <p className="text-lg text-muted-foreground mb-8">
-              Merci pour votre message. Notre équipe vous répondra dans les plus brefs délais selon la priorité indiquée.
-            </p>
-            <div className="flex flex-col sm:flex-row gap-4 justify-center">
-              <Button
-                variant="default"
-                iconName="ArrowLeft"
-                iconPosition="left"
-                onClick={() => setSubmitStatus(null)}
-              >
-                Envoyer un autre message
-              </Button>
-              <Button
-                variant="outline"
-                iconName="Home"
-                iconPosition="left"
-                onClick={() => window.location.href = '/homepage'}
-              >
-                Retour à l'accueil
-              </Button>
-            </div>
-          </div>
-        </div>
-      </section>
-    );
+  const recipient = formData.category === 'volunteer' ? 'benevoles@amjhub.org' : 'contact@amjhub.org';
+  function handleSubmit(e) {
+    e.preventDefault();
+    const {firstName,lastName,email,phone,subject,category,message,urgency,newsletter}=formData;
+    const body = [
+      categoryOptions.find(o=>o.value===category)?.label,
+      'Priorité : '+urgencyOptions.find(o=>o.value===urgency)?.label.split(' - ')[0],
+      '',message,'',firstName+' '+lastName,email,phone,
+      newsletter ? 'Je souhaite recevoir la newsletter.' : ''
+    ].join('\n');
+    window.location.href='mailto:'+recipient+'?subject='+encodeURIComponent(subject)+'&body='+encodeURIComponent(body);
   }
 
   return (
-    <section className="py-16 lg:py-24 bg-muted/30">
+    <section ref={form} className="scroll-mt-16 py-16 lg:py-24 bg-muted/30">
       <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="text-center mb-12">
           <h2 className="text-3xl lg:text-4xl font-heading font-bold text-foreground mb-4">
             Envoyez-nous un message
           </h2>
           <p className="text-lg text-muted-foreground">
-            Remplissez le formulaire ci-dessous et nous vous répondrons rapidement
+            Le formulaire prépare un brouillon. Envoyez-le dans votre messagerie ou écrivez directement à {recipient}.
           </p>
         </div>
 
@@ -206,7 +165,7 @@ const ContactForm = () => {
                 Message <span className="text-conversion">*</span>
               </label>
               <textarea
-                name="message"
+                name="message" minLength={20}
                 value={formData?.message}
                 onChange={handleInputChange}
                 rows={6}
@@ -244,13 +203,13 @@ const ContactForm = () => {
               <Button
                 type="submit"
                 variant="default"
-                loading={isSubmitting}
+
                 iconName="Send"
                 iconPosition="right"
                 className="flex-1"
                 disabled={!formData?.firstName || !formData?.lastName || !formData?.email || !formData?.subject || !formData?.category || !formData?.message}
               >
-                {isSubmitting ? 'Envoi en cours...' : 'Envoyer le message'}
+                Ouvrir ma messagerie
               </Button>
               <Button
                 type="button"
@@ -273,14 +232,6 @@ const ContactForm = () => {
               </Button>
             </div>
 
-            {submitStatus === 'error' && (
-              <div className="flex items-center space-x-3 p-4 bg-error/10 border border-error/20 rounded-lg">
-                <Icon name="AlertCircle" size={20} className="text-error" />
-                <p className="text-sm text-error">
-                  Une erreur s'est produite. Veuillez réessayer ou nous contacter directement.
-                </p>
-              </div>
-            )}
           </form>
         </div>
       </div>

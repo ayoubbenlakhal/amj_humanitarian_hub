@@ -54,11 +54,10 @@ const FloatingCTA = () => {
   const handleActionClick = (actionId) => {
     switch (actionId) {
       case 'donate':
-        // Scroll to donation section or open donation modal
-        window.location.href = '#donation-section';
+        window.location.href = '/contact-connect?type=donation';
         break;
       case 'volunteer':
-        window.location.href = '/contact-connect';
+        window.location.href = '/contact-connect?type=volunteer';
         break;
       case 'share':
         if (navigator.share) {

@@ -1,0 +1,17 @@
+.amj-members .ma-wrap{max-width:1080px}
+.amj-members .ma-kpis button{display:block;padding:22px;text-align:left;border-radius:20px}
+.amj-members .ma-kpis button[aria-pressed=true] svg{color:#79f5d4}
+.amj-members .ma-kpis button:hover{transform:translateY(-3px)}
+.amj-members form label,.amj-members form input{display:block;width:100%;margin:12px 0}
+.amj-members form.ma-panel{max-width:560px;margin:38px auto}
+.amj-members summary{font-size:18px;font-weight:bold;cursor:pointer}
+.amj-members .ma-panel p+button{margin-top:18px}
+.amj-members .member-band{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:14px;padding:28px;border-radius:22px;margin:22px 0;background:radial-gradient(circle at 90% 10%,#135161,transparent 36%),#102639;color:white}
+.amj-members .member-band small,.amj-members .member-band a{color:#79f5d4}
+.member-line{display:grid;align-items:center;grid-template-columns:1.3fr 1fr 1fr 1.6fr;gap:16px;border-top:1px solid #dfe8e9;margin-top:15px;padding-top:15px}
+.member-line .ma-buttons{justify-content:flex-end}
+.member-line [data-state]{padding:6px 12px;border-radius:30px;background:#fff0d1;color:#7b5000;font-size:13px;font-weight:700;justify-self:start}
+.member-line [data-state=active]{background:#daf8eb;color:#126250}
+.member-line [data-state=suspended]{background:#ffe7df;color:#95290f}
+@media(max-width:840px){.member-line{grid-template-columns:repeat(2,minmax(0,1fr))}.member-line .ma-buttons{justify-content:flex-start}}
+@media(max-width:480px){.member-line{grid-template-columns:100%}.amj-members .ma-kpis button{padding:14px}}

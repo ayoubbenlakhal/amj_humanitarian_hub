@@ -25,7 +25,7 @@ const InstagramFeed = () => {
     {
       id: 3,
       image: "https://images.unsplash.com/photo-1559027615-cd4628902d4a?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80",
-      caption: "Construction d\'un nouveau puits dans le village de Koundara. L\'eau potable pour tous! 💧🌍 #EauPotable #Développement",
+      caption: "Construction d\'un nouveau puits dans la province d’Azilal. L\'eau potable pour tous! 💧🌍 #EauPotable #Développement",
       likes: 312,
       comments: 25,
       timestamp: "Il y a 1 jour"
@@ -67,7 +67,7 @@ const InstagramFeed = () => {
           </div>
           
           <h2 className="text-3xl sm:text-4xl font-heading font-bold text-foreground mb-4">
-            Notre Communauté en Action
+            Communauté · Publications de démonstration
           </h2>
           
           <p className="text-lg text-muted-foreground max-w-2xl mx-auto">

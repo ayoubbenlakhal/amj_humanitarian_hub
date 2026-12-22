@@ -1,0 +1,54 @@
+.amj-hero{background:radial-gradient(ellipse at 76% 43%,#104053 0,transparent 46%),#081624;color:white;padding:64px 0 0;overflow:hidden;font-family:Inter,Arial,sans-serif;--mint:#68efd1}
+.amj-layout,.amj-impact{width:min(89%,1320px);margin:auto;display:grid;align-items:center}
+.amj-layout{grid-template-columns:49% 51%;min-height:min(78vh,850px);padding:42px 0}
+.amj-intro{position:relative;z-index:1}
+.amj-kicker,.atlas-card small{text-transform:uppercase;letter-spacing:.15em;color:var(--mint);font:700 12px Arial,sans-serif}
+.amj-kicker,.amj-actions,.amj-actions a,.amj-slides,.amj-impact strong,.atlas-card strong{display:flex;align-items:center;gap:12px}
+.amj-story{animation:amj-rise .6s ease-out}
+.amj-story h1{font:800 clamp(56px,6.8vw,102px)/.99 Arial,sans-serif;letter-spacing:-.075em;margin:28px 0 22px}
+.amj-story em{color:var(--mint);font-style:normal}
+.amj-story p{max-width:490px;width:94%;font-size:clamp(16px,1.3vw,19px);line-height:1.65;color:#c2d2df;min-height:6.6em}
+.amj-actions{flex-wrap:wrap;margin-top:12px}
+.amj-actions a{font-size:15px;font-weight:700;padding:16px 22px;border-radius:40px;border:1px solid #90a2b3;transition:transform .25s,background .25s}
+.amj-actions a:first-child{color:#091725;background:var(--mint);border-color:transparent}
+.amj-actions a:hover{transform:translateY(-4px);background:white;color:#081624}
+.amj-slides{margin-top:22px;gap:0}
+.amj-slides button{height:40px;padding:0 5px;color:#bbc9d9}
+.amj-slides span{display:block;width:27px;height:4px;background:#496677;border-radius:4px;transition:width .3s}
+.amj-slides [aria-pressed=true] span{background:var(--mint);width:55px}
+.atlas-card{position:relative;display:flex;align-items:center;justify-content:space-between;text-align:center;width:min(96%,418px);margin:12px auto 0;border-radius:19px;border:1px solid #6896a9;background:#0c2436f5;padding:12px 6px;box-shadow:0 14px 35px #0004}
+.atlas-card button{padding:10px}
+.atlas-card strong{font-size:15px;margin:4px 0;justify-content:center;gap:5px}
+.atlas-card :is(button,a):hover,.amj-impact:hover strong{color:var(--mint)}
+.amj-impact{border-top:1px solid #ffffff35;grid-template-columns:1.4fr 1fr 1fr auto;padding:32px 0;gap:16px}
+.amj-impact div{color:#c2d2df;font-size:14px}
+.amj-impact b{display:block;font:bold 34px Arial;color:white;letter-spacing:-.04em;margin-bottom:4px}
+.amj-impact strong{font-size:15px}
+@keyframes atlas-spin{to{transform:rotate(360deg)}}
+@keyframes atlas-pulse{to{transform:scale(2.2);opacity:0}}
+@keyframes amj-rise{from{opacity:0;transform:translateY(16px)}}
+.amj-hero[data-paused=true] *::after{animation-play-state:paused}
+@media(max-width:960px){
+ .amj-layout{grid-template-columns:100%;gap:18px}
+ .amj-story h1{font-size:clamp(48px,14vw,88px)}
+ .amj-story p{min-height:0;width:100%}
+ .amj-actions{margin-top:25px;gap:8px}
+ .amj-actions a{font-size:14px;padding:13px;gap:5px}
+
+ .amj-impact{grid-template-columns:1fr 1fr}
+ .amj-impact div{font-size:12px}
+ .amj-impact b{font-size:28px}
+}
+@media(prefers-reduced-motion:reduce){
+ .amj-hero *,.amj-hero *::after{animation:none!important;transition:none!important}
+}
+
+.local-focus{min-width:0;text-align:center}
+.local-focus a{overflow-wrap:anywhere;min-width:0}
+.local-orbit{width:min(85%,420px);margin:auto;aspect-ratio:1;position:relative;display:grid;place-items:center}
+.local-orbit::before,.local-orbit::after{content:'';position:absolute;inset:3%;border:2px dashed #57ddbe80;border-radius:50%;animation:atlas-spin 80s linear infinite}
+.local-orbit::after{inset:10%;border:6px dotted #ffab73;animation-direction:reverse;animation-duration:60s}
+.local-orbit .ma-ring{width:70%;padding:5%;background:conic-gradient(#68efd1 var(--progress),#204457 0);box-shadow:0 0 54px #3ccfb040}
+.local-orbit .ma-ring div{background:#0c2336;color:#c2d2df}
+.local-orbit .ma-ring b{color:white;font-size:clamp(30px,5vw,70px);letter-spacing:-.07em}
+.amj-hero[data-paused=true] *::before{animation-play-state:paused}

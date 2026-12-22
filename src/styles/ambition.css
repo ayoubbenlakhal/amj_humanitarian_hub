@@ -1,0 +1,236 @@
+:root {
+  --ink: #38282a;
+  --paper: #fcf9f8;
+  --clay: #821f21;
+  --green: #661917;
+  --brand: #661917;
+  --amj-grey: #8c8a89;
+  --line: #e6dedc;
+  --color-primary: #781b1c;
+  --color-secondary: #595454;
+  --color-foreground: #342728;
+  --color-trust: #461216;
+  --color-text-primary: #35292a;
+  --color-muted: #f6f4f3;
+  --color-text-secondary: #625d5c;
+  --color-muted-foreground: #655e5d;
+  --color-ring: #821f21;
+  --color-conversion: #721819;
+  --color-accent: #e9d2d0;
+  --color-accent-foreground: #431a1a;
+}
+.amj-nav {
+  background: white;
+  border-bottom: 1px solid var(--line);
+}
+.amj-nav > div {
+  height: 80px;
+  width: min(92%, 1370px);
+}
+.amj-logo {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 90px;
+  height: 76px;
+  overflow: hidden;
+  background: white;
+  border-radius: 6px;
+  flex-shrink: 0;
+}
+.amj-logo img {
+  width: 115px;
+  height: 115px;
+  max-width: none;
+  flex: none;
+}
+.amj-nav nav {
+  gap: clamp(12px, 1.32vw, 24px);
+  font-size: 13.5px;
+}
+.amj-nav nav a:hover,
+.amj-nav nav [aria-current] {
+  color: var(--brand);
+}
+.amj-join:hover,
+.amj-actions a:hover,
+.ma .ma-primary:hover {
+  background: #912e2d;
+}
+.amj-hero {
+  padding-top: 80px;
+  --mint: #f2d6d1;
+}
+.amj-story p,
+.ma p,
+.ma-cards a span {
+  color: #625b5b;
+}
+.amj-actions a {
+  border-color: #cdbebe;
+}
+.amj-slides span {
+  background: #d8d0d0;
+}
+.amj-impact,
+.amj-foot,
+.ma-kpis > div:first-child {
+  background: var(--brand);
+}
+.amj-impact div,
+.amj-impact strong,
+.card-promo p,
+.ma-kpis > div:first-child svg {
+  color: #fff3f0;
+}
+.amj-foot .amj-logo {
+  margin-right: auto;
+}
+.card-promo,
+.amj-members .member-band {
+  background:
+    radial-gradient(ellipse at 90% 100%, #8a3938, transparent 60%), #491016;
+}
+.card-promo a {
+  background: #fff;
+  color: var(--brand);
+}
+.ma {
+  background: #f7f6f5;
+  padding-top: 120px;
+}
+.ma-contact {
+  padding-top: 124px;
+}
+.ma :is(input, textarea, select, button) {
+  border-color: #ded7d6;
+  color: #43292b;
+}
+.ma button:hover,
+.ma a:hover,
+.ma small,
+.ma-kpis svg,
+.ma .ma-ring b {
+  color: var(--brand);
+}
+.ma button:hover,
+.ma a:hover {
+  border-color: #9e7575;
+}
+.ma button.ma-primary,
+.ma .ma-primary,
+.ma button[aria-pressed="true"] {
+  background: var(--brand);
+  color: white;
+  border-color: transparent;
+}
+.ma :is(.ma-panel, .ma-cards a, .ma-kpis > div, .ma-charts section, dialog) {
+  border-color: var(--line);
+}
+.ma .ma-cards a:nth-child(3n + 1) {
+  border-top-color: var(--brand);
+}
+.ma .ma-cards a:nth-child(3n + 2) {
+  border-top-color: var(--amj-grey);
+}
+.ma .ma-cards a:nth-child(3n) {
+  border-top-color: #b37e78;
+}
+.ma progress::-webkit-progress-value {
+  background: linear-gradient(90deg, #661917, #ae5855);
+}
+.ma progress::-moz-progress-bar {
+  background: var(--brand);
+}
+.ma .ma-ring {
+  background: conic-gradient(var(--brand) var(--progress), #eee9e8 0);
+}
+.ma .ma-ring div {
+  color: #655858;
+}
+.ma .studio-proof {
+  background:
+    radial-gradient(#d8cecc 1px, transparent 1px) 0 0 / 15px 15px,
+    #f3eeec !important;
+}
+.ma .studio-line:hover {
+  background: #f9f0ed;
+}
+.ma.amj-members .member-band small,
+.ma.amj-members .member-band a,
+.ma.amj-members .ma-kpis button[aria-pressed="true"] svg {
+  color: #ffebe6;
+}
+body :focus-visible {
+  outline-color: #a34c4c;
+}
+@media (max-width: 1140px) {
+  .amj-nav nav {
+    max-height: calc(100dvh - 81px);
+    background: white;
+  }
+}
+@media (max-width: 600px) {
+  .amj-kicker {
+    font-size: 10px;
+    letter-spacing: 0.09em;
+  }
+  .amj-nav > div {
+    width: 92%;
+  }
+  .amj-nav nav {
+    gap: 2px;
+  }
+  .ma .ma-row h1 {
+    font-size: 32px;
+  }
+}
+.amj-next {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  background: white;
+  color: var(--brand);
+  padding: 26px max(5.5%, calc((100% - 1320px) / 2));
+  border-bottom: 1px solid var(--line);
+}
+.amj-next div {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+.amj-next small {
+  letter-spacing: 0.08em;
+  font-weight: 700;
+}
+.amj-next b {
+  display: block;
+  font-size: clamp(18px, 2vw, 26px);
+  letter-spacing: -0.04em;
+  margin-top: 6px;
+}
+.amj-next span {
+  margin-left: auto;
+  font-size: 14px;
+  font-weight: 750;
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  flex-shrink: 0;
+}
+.amj-next:hover span {
+  text-decoration: underline;
+}
+@media (max-width: 600px) {
+  .amj-next {
+    flex-wrap: wrap;
+  }
+  .amj-next span {
+    margin-left: 0;
+  }
+}
+.amj-nav nav a[aria-current] {color:var(--brand)}
+.amj-nav nav a[aria-current]::after {background:var(--brand)}
+.amj-nav .amj-logo:focus-visible {outline-offset:0}
+.ma .ma-kpis>div:first-child svg {color:#f6e5e3}
+.ma .ma-bar progress {accent-color:var(--brand)}
+.ma-contact .scroll-mt-16 {scroll-margin-top:82px}

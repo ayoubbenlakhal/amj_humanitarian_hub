@@ -11,7 +11,7 @@ const VolunteerSpotlight = () => {
       name: "Aminata Diallo",
       age: 24,
       role: "Coordinatrice Éducation",
-      location: "Conakry, Guinée",
+      location: "Rabat, Maroc",
       avatar: "https://images.pexels.com/photos/3763188/pexels-photo-3763188.jpeg?auto=compress&cs=tinysrgb&w=400&h=400&dpr=2",
       quote: `Rejoindre AMJ a transformé ma vision de l'engagement humanitaire. Ici, nous ne sommes pas seulement des volontaires, nous sommes des agents de changement. Chaque projet nous permet d'apprendre, de grandir et surtout de voir l'impact direct de nos actions sur les communautés.`,
       impact: "480 enfants formés",
@@ -25,7 +25,7 @@ const VolunteerSpotlight = () => {
       name: "Ibrahim Konaté",
       age: 27,
       role: "Responsable Santé Mobile",
-      location: "Bamako, Mali",
+      location: "Taroudant, Maroc",
       avatar: "https://images.pexels.com/photos/2379004/pexels-photo-2379004.jpeg?auto=compress&cs=tinysrgb&w=400&h=400&dpr=2",
       quote: `Ce qui me passionne chez AMJ, c'est notre approche innovante. Nous utilisons la technologie et les réseaux sociaux pour maximiser notre impact. Nos cliniques mobiles ont révolutionné l'accès aux soins dans les zones reculées.`,
       impact: "2,150 patients soignés",
@@ -39,7 +39,7 @@ const VolunteerSpotlight = () => {
       name: "Fatou Sow",
       age: 22,
       role: "Animatrice Communautaire",
-      location: "Dakar, Sénégal",
+      location: "Fès, Maroc",
       avatar: "https://images.pexels.com/photos/3763152/pexels-photo-3763152.jpeg?auto=compress&cs=tinysrgb&w=400&h=400&dpr=2",
       quote: `AMJ m'a donné l'opportunité de développer mes compétences en leadership tout en servant ma communauté. L'énergie de notre équipe jeune et dynamique est contagieuse. Nous créons vraiment un mouvement de changement positif.`,
       impact: "200 femmes formées",
@@ -53,7 +53,7 @@ const VolunteerSpotlight = () => {
       name: "Moussa Traoré",
       age: 26,
       role: "Chef de Projet Environnement",
-      location: "Ouagadougou, Burkina Faso",
+      location: "Agadir, Maroc",
       avatar: "https://images.pexels.com/photos/2379005/pexels-photo-2379005.jpeg?auto=compress&cs=tinysrgb&w=400&h=400&dpr=2",
       quote: `Travailler avec AMJ, c'est faire partie d'une famille unie par une vision commune. Nos projets environnementaux ne se contentent pas de planter des arbres, nous éduquons les communautés sur la durabilité et le changement climatique.`,
       impact: "5,000 arbres plantés",
@@ -93,7 +93,7 @@ const VolunteerSpotlight = () => {
           </div>
           
           <h2 className="text-3xl sm:text-4xl font-heading font-bold text-foreground mb-4">
-            Nos Volontaires Témoignent
+            Témoignages de démonstration
           </h2>
           
           <p className="text-lg text-muted-foreground max-w-2xl mx-auto">

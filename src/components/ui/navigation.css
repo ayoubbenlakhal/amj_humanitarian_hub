@@ -1,0 +1,16 @@
+.amj-nav{position:fixed;inset:0 0 auto;background:#081624fa;color:white;z-index:45;border-bottom:1px solid #ffffff1a;font-family:Inter,Arial,sans-serif}
+.amj-nav>div,.amj-nav nav,.amj-logo,.amj-join{display:flex;align-items:center}
+.amj-nav>div{width:min(89%,1320px);margin:auto;height:64px;justify-content:space-between}
+.amj-logo{font:bold 29px Arial,sans-serif;letter-spacing:-2px;gap:8px}
+.amj-logo svg,.amj-nav nav a:hover,.amj-nav [aria-current]{color:#65edcf}
+.amj-nav nav{gap:clamp(18px,2.6vw,44px);font-size:14px;font-weight:500}
+.amj-nav nav a{transition:color .2s;padding:10px 0}
+.amj-join{border-radius:32px;background:#68efd1;color:#061825;font-size:14px;font-weight:700;gap:9px;padding:11px 18px}
+.amj-join:hover{background:white}
+.amj-nav button{display:none}
+@media(max-width:1140px){
+ .amj-nav nav{display:none;position:absolute;top:100%;left:0;width:100%;background:#081624;max-height:calc(100dvh - 65px);overflow:auto;padding:15px 6%}
+ .amj-nav nav[data-open=true]{display:grid;gap:6px}
+ .amj-nav button{display:block;order:3;padding:10px;margin-right:-10px}
+ .amj-join{margin-left:auto;margin-right:12px;padding:10px 14px}
+}

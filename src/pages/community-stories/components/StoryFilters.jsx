@@ -29,12 +29,7 @@ const StoryFilters = ({ filters, activeFilters, onFilterChange, onClearFilters }
       key: 'location',
       label: 'Localisation',
       icon: 'MapPin',
-      options: [
-        { value: 'france', label: 'France', count: filters?.location?.france || 0 },
-        { value: 'senegal', label: 'Sénégal', count: filters?.location?.senegal || 0 },
-        { value: 'morocco', label: 'Maroc', count: filters?.location?.morocco || 0 },
-        { value: 'other', label: 'Autres', count: filters?.location?.other || 0 }
-      ]
+      options: Object.entries(filters.location).map(([city,count])=>({value:city,label:city,count}))
     }
   ];
 

@@ -1,0 +1,344 @@
+:root {
+  --ink: #103f36;
+  --paper: #faf8f1;
+  --clay: #bb4b2f;
+  --green: #105446;
+  --color-primary: #b8472d;
+  --color-secondary: #156451;
+  --color-foreground: #103f36;
+  --color-trust: #103f36;
+  --color-text-primary: #103f36;
+  --color-muted: #f0f4ef;
+  --color-text-secondary: #52605c;
+  --face: "Manrope Variable", Arial, sans-serif;
+}
+body,
+.amj-nav,
+.amj-hero,
+.ma,
+.ma h1,
+.ma h2,
+.ma h3,
+.font-heading,
+.ma-contact {
+  font-family: var(--face);
+}
+body :focus-visible {
+  outline: 3px solid #d87936;
+  outline-offset: 4px;
+}
+.amj-nav {
+  background: #faf8f1fa;
+  color: var(--ink);
+  border-color: #103f3621;
+  backdrop-filter: blur(12px);
+}
+.amj-logo {
+  font: 850 29px var(--face);
+}
+.amj-logo svg {
+  color: var(--clay);
+}
+.amj-nav nav {
+  gap: clamp(14px, 1.7vw, 30px);
+  font-weight: 680;
+  font-size: 14px;
+}
+.amj-nav nav a {
+  position: relative;
+}
+.amj-nav nav [aria-current],
+.amj-nav nav a:hover {
+  color: var(--clay);
+}
+.amj-nav nav [aria-current]:after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: 3px;
+  width: 100%;
+  height: 2px;
+  background: currentColor;
+}
+.amj-join,
+.amj-actions a:first-child,
+.ma .ma-primary,
+.ma button[aria-pressed="true"] {
+  background: var(--green);
+  color: white;
+  border-color: transparent;
+}
+.amj-join:hover,
+.amj-actions a:hover,
+.ma .ma-primary:hover {
+  background: var(--clay);
+  color: white;
+  border-color: transparent;
+}
+.amj-hero {
+  background: var(--paper);
+  color: var(--ink);
+}
+.amj-layout {
+  grid-template-columns: 49% 51%;
+  min-height: unset;
+  padding: clamp(38px, 4vw, 76px) 0 clamp(30px, 3vw, 52px);
+}
+.amj-story h1 {
+  font: 800 clamp(58px, 6.6vw, 101px)/1 var(--face);
+  letter-spacing: -0.073em;
+  margin: 20px 0 26px;
+}
+.amj-story em {
+  font:
+    italic 400 1.15em/0.99 "Instrument Serif",
+    Georgia,
+    serif;
+  letter-spacing: -0.028em;
+  color: var(--clay);
+}
+.amj-kicker {
+  font: 800 11px var(--face);
+  letter-spacing: 0.16em;
+  color: var(--clay);
+}
+.amj-story p {
+  color: #455f56;
+  min-height: 5.3em;
+  font-weight: 500;
+  line-height: 1.75;
+}
+.amj-actions {
+  margin-top: 24px;
+}
+.amj-actions a {
+  border-color: #b2c1b7;
+  padding: 15px 21px;
+}
+.amj-slides button {
+  color: var(--ink);
+}
+.amj-slides span {
+  background: #ccd4ca;
+  height: 3px;
+}
+.amj-slides [aria-pressed="true"] span {
+  background: var(--clay);
+}
+.atlas-art {
+  width: 100%;
+  overflow: visible;
+  animation: amj-rise 0.95s ease-out;
+}
+.atlas-birds {
+  animation: glide 9s ease-in-out infinite alternate;
+}
+.atlas-cloud {
+  animation: glide 20s ease-in-out infinite alternate-reverse;
+}
+.amj-hero[data-paused="true"] .atlas-art * {
+  animation-play-state: paused;
+}
+@keyframes glide {
+  to {
+    transform: translate(28px, -9px);
+  }
+}
+.amj-impact {
+  width: 100%;
+  padding: 32px max(5.5%, calc((100% - 1320px) / 2));
+  background: var(--ink);
+  border: 0;
+  color: #ffe2ac;
+}
+.amj-impact div {
+  color: #e2ede5;
+  font-weight: 500;
+}
+.amj-impact b {
+  font: 750 36px var(--face);
+  letter-spacing: -0.045em;
+}
+.amj-impact strong {
+  border: 1px solid #ffffff55;
+  padding: 14px 18px;
+  border-radius: 40px;
+  justify-self: start;
+}
+.ma {
+  background: #f5f6f1;
+  color: var(--ink);
+}
+.ma-wrap {
+  width: min(89%, 1320px);
+}
+.ma-kpis > div:first-child {
+  background: var(--ink);
+}
+.ma-kpis > div,
+.ma-panel,
+.ma-charts section,
+.ma-cards a {
+  border-color: #e0e6df;
+  box-shadow: 0 5px 20px #103f3606;
+}
+.ma-kpis > div,
+.ma-cards a {
+  animation: amj-rise 0.5s both;
+}
+.ma-kpis > div:nth-child(2),
+.ma-cards a:nth-child(2) {
+  animation-delay: 0.07s;
+}
+.ma-kpis > div:nth-child(3),
+.ma-cards a:nth-child(3) {
+  animation-delay: 0.14s;
+}
+.ma-kpis > div:nth-child(4) {
+  animation-delay: 0.21s;
+}
+.ma-cards a {
+  border-top: 4px solid #d88554;
+}
+.ma-cards a:nth-child(3n + 2) {
+  border-top-color: #13775d;
+}
+.ma-cards a:nth-child(3n) {
+  border-top-color: #d5ac54;
+}
+.ma-cards a:hover {
+  box-shadow: 0 15px 35px #103f3612;
+}
+.ma-cards a p {
+  display: -webkit-box;
+  -webkit-line-clamp: 3;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+.ma-cards a span {
+  font-size: 13px;
+  color: #62766f;
+}
+.ma progress::-webkit-progress-value {
+  background: #197a65;
+}
+.ma .ma-primary {
+  font-weight: 750;
+}
+.amj-hero + .ma h2,
+.card-promo h2 {
+  font: 800 clamp(32px, 3vw, 46px)/1.15 var(--face);
+  letter-spacing: -0.05em;
+}
+.card-promo,
+.amj-foot {
+  padding: 44px max(5.5%, calc((100% - 1320px) / 2));
+  display: flex;
+  align-items: center;
+  gap: 26px;
+  flex-wrap: wrap;
+  color: white;
+  background: var(--ink);
+}
+.card-promo {
+  justify-content: space-between;
+  background:
+    radial-gradient(ellipse at 80% 140%, #297f67, transparent 60%), var(--ink);
+}
+.card-promo h2 {
+  margin: 12px 0;
+}
+.card-promo p {
+  color: #dceae4;
+}
+.card-promo a {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  color: var(--ink);
+  background: #ffdc9c;
+  padding: 16px 22px;
+  border-radius: 40px;
+  font-weight: 750;
+}
+.amj-foot b {
+  margin-right: auto;
+  font-size: 22px;
+}
+.amj-foot a:hover {
+  text-decoration: underline;
+}
+@media (max-width: 1140px) {
+  .amj-nav nav {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    width: 100%;
+    background: var(--paper);
+    max-height: calc(100dvh - 65px);
+    overflow: auto;
+    padding: 15px 6%;
+    box-shadow: 0 14px 22px #143a3615;
+  }
+  .amj-nav nav[data-open="true"] {
+    display: grid;
+    gap: 4px;
+  }
+  .amj-nav button {
+    display: block;
+    order: 3;
+    padding: 10px;
+    margin-right: -10px;
+  }
+  .amj-join {
+    margin-left: auto;
+    margin-right: 12px;
+    padding: 10px 14px;
+  }
+}
+@media (max-width: 960px) {
+  .amj-layout {
+    grid-template-columns: 100%;
+    gap: 4px;
+  }
+  .amj-story h1 {
+    font-size: clamp(52px, 13.4vw, 82px);
+  }
+  .amj-story p {
+    width: 100%;
+    min-height: 0;
+  }
+  .atlas-art {
+    max-width: 490px;
+    justify-self: center;
+  }
+  .amj-actions a {
+    font-size: 14px;
+    padding: 13px 14px;
+  }
+  .amj-impact strong {
+    padding: 10px 13px;
+    font-size: 13px;
+  }
+  .amj-impact b {
+    font-size: 28px;
+  }
+  .amj-slides {
+    margin-top: 10px;
+  }
+  .amj-foot {
+    gap: 18px;
+    font-size: 14px;
+  }
+  .amj-foot b {
+    width: 100%;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .atlas-art *,
+  .ma-kpis > div,
+  .ma-cards a {
+    animation: none !important;
+  }
+}

@@ -1,0 +1,587 @@
+.site-six .amj-controls .xlang {
+  display: block;
+  color: var(--accent);
+  font-size: 15px;
+  font-weight: 750;
+  padding: 8px;
+  order: 0;
+  margin: 0;
+}
+.site-six .amj-controls .amj-mode {
+  order: 0;
+  margin: 0;
+}
+.site-six nav {
+  gap: clamp(12px, 1.45vw, 24px);
+}
+.xpage {
+  min-height: 100vh;
+  padding: 92px 0 56px;
+  background: var(--base);
+}
+.xpublic {
+  width: min(90%, 1230px);
+  margin: 0 auto;
+  padding: clamp(38px, 5vw, 80px) 0;
+  color: var(--text);
+  font: 500 15px/1.6 var(--face);
+  overflow-wrap: anywhere;
+}
+.xpublic .xpublic {
+  width: 100%;
+}
+.xpublic :is(button, select, input) {
+  accent-color: var(--accent);
+  cursor: pointer;
+}
+.xpublic :focus-visible,
+.xlang:focus-visible {
+  outline: 3px solid #c98243;
+  outline-offset: 3px;
+}
+.xheading,
+.xbetween,
+.xcontrols,
+.xtabs,
+.xfilters,
+.xpublic small,
+.xpublic article a,
+.xpublic label {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.xheading,
+.xbetween {
+  justify-content: space-between;
+  flex-wrap: wrap;
+}
+.xheading {
+  margin-bottom: 28px;
+}
+.xpublic small {
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 0.13em;
+  color: var(--accent);
+}
+.xpublic h2,
+.xpublic h1 {
+  font: 800 clamp(28px, 3.75vw, 52px)/1.2 var(--face);
+  letter-spacing: -0.056em;
+  color: var(--text);
+  margin-top: 8px;
+}
+.xpublic h3 {
+  font: 800 20px/1.3 var(--face);
+  letter-spacing: -0.035em;
+  color: var(--text);
+}
+.xheading label {
+  font-size: 13px;
+  color: var(--sub);
+  cursor: pointer;
+}
+.xheading input {
+  width: 17px;
+  height: 17px;
+  border-radius: 4px;
+  color: var(--accent);
+}
+.xgrid {
+  display: grid;
+  grid-template-columns: 46% 54%;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 28px;
+  overflow: hidden;
+  box-shadow: 0 18px 44px #38121808;
+}
+.xmap {
+  overflow: hidden;
+  background: radial-gradient(
+    ellipse at 65% 45%,
+    #a23441,
+    #6a1c2b 62%,
+    #481220
+  );
+  position: relative;
+  display: grid;
+  align-items: center;
+  padding: 45px 12px 34px;
+}
+.xmap svg {
+  width: 100%;
+  max-height: 560px;
+  overflow: hidden;
+  direction: ltr;
+}
+.xmap g[role="button"] {
+  cursor: pointer;
+}
+.xmap g[role="button"]:hover circle:nth-last-child(2),
+.xmap g:focus-visible circle:nth-last-child(2) {
+  fill: #de5a20;
+  stroke-width: 4;
+}
+.xmap small,
+.xmap .xzoom {
+  position: absolute;
+  color: #ffeae2;
+  letter-spacing: 0;
+  inset-inline-start: 22px;
+  bottom: 17px;
+  font-size: 12px;
+  font-weight: 500;
+}
+.xmap .xzoom {
+  bottom: auto;
+  top: 18px;
+  border: 1px solid #ffffff6b;
+  background: #541322d9;
+  padding: 7px 15px;
+  border-radius: 30px;
+}
+.xpulse {
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: xblink 1.7s ease-out 3;
+}
+@keyframes xblink {
+  to {
+    transform: scale(2.4);
+    opacity: 0;
+  }
+}
+.xside {
+  padding: clamp(20px, 2.7vw, 42px);
+  min-width: 0;
+}
+.xpublic select,
+.xfilters button,
+.xcontrols button,
+.xtabs button,
+.xgallery dialog button {
+  border: 1px solid var(--line);
+  border-radius: 24px;
+  padding: 10px 16px;
+  background: var(--surface);
+  color: var(--text);
+  font: 700 13px/1.5 var(--face);
+}
+.xpublic select {
+  min-width: 0;
+  max-width: 100%;
+  padding-right: 32px;
+  text-overflow: ellipsis;
+}
+.xfilters select:first-child {
+  flex: 1;
+}
+.xfilters button,
+.xcontrols button,
+.xgallery dialog button {
+  display: grid;
+  place-items: center;
+  width: 40px;
+  height: 40px;
+  padding: 0;
+  flex: none;
+}
+.xstats {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 15px;
+  padding: 26px 0;
+  border-bottom: 1px solid var(--line);
+  margin-bottom: 23px;
+  color: var(--sub);
+  font-size: 13px;
+}
+.xstats b {
+  display: block;
+  font-size: clamp(23px, 2.4vw, 34px);
+  line-height: 1.3;
+  letter-spacing: -0.04em;
+  color: var(--accent);
+}
+.xcontrols {
+  font-size: 13px;
+  font-weight: 700;
+  justify-content: center;
+}
+.xtabs {
+  flex-wrap: wrap;
+}
+.xpublic button:disabled {
+  opacity: 0.5;
+  cursor: default;
+}
+.xtabs button[aria-pressed="true"],
+.xpublic :is(.xcontrols, .xfilters, .xtabs) button:enabled:hover {
+  background: #7e1e2c;
+  color: white;
+}
+.xtrack {
+  display: flex;
+  overflow-x: auto;
+  scrollbar-width: thin;
+  scrollbar-color: var(--line) transparent;
+  padding: 12px 0 18px;
+  scroll-behavior: smooth;
+}
+.xtrack button {
+  flex: none;
+  position: relative;
+  text-align: start;
+  color: var(--sub);
+  padding-inline-end: 20px;
+  min-width: 118px;
+  font-size: 12px;
+}
+.xtrack time {
+  display: block;
+  border-bottom: 1px solid var(--line);
+  padding: 0 0 13px;
+}
+.xtrack button span {
+  display: block;
+  font-weight: 800;
+  padding-top: 12px;
+}
+.xtrack span:before {
+  content: "";
+  position: absolute;
+  inset-inline-start: 0;
+  top: 27px;
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background: var(--line);
+  border: 2px solid var(--surface);
+}
+.xtrack button[aria-pressed="true"] span:before {
+  background: var(--accent);
+  box-shadow: 0 0 0 3px var(--soft);
+}
+.xtrack button[aria-pressed="true"] {
+  color: var(--accent);
+}
+.xtrack button:focus-visible {
+  outline-offset: -2px;
+}
+.xpublic article {
+  margin: 15px 0 0;
+  background: var(--base);
+  border: 1px solid var(--line);
+  border-radius: 18px;
+  padding: 20px;
+}
+.xpublic article div {
+  animation: amj-rise 0.35s ease-out;
+}
+.xpublic article small {
+  letter-spacing: 0;
+  font-size: 12px;
+}
+.xpublic article h3 {
+  margin: 8px 0;
+}
+.xpublic article p,
+.xar p {
+  color: var(--sub);
+  line-height: 1.7;
+}
+.xpublic article a,
+.xar > a {
+  font-weight: 800;
+  color: var(--accent);
+  margin-top: 14px;
+}
+.xgallery {
+  padding-top: 42px;
+}
+.xtiles {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(240px, 100%), 1fr));
+  gap: 16px;
+}
+.xtiles button {
+  position: relative;
+  border-radius: 20px;
+  overflow: hidden;
+  isolation: isolate;
+  min-height: 240px;
+  max-height: 360px;
+  color: white;
+  background: #551526;
+}
+.xtiles button > span,
+.xtiles img,
+.xposter {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.xtiles img {
+  transition: transform 0.5s;
+}
+.xtiles button:hover img {
+  transform: scale(1.06);
+}
+.xtiles button > span {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 20px;
+  font-size: 14px;
+  font-weight: 750;
+  text-align: start;
+  background: linear-gradient(transparent 40%, #1b0810e6);
+}
+.xposter {
+  display: grid;
+  align-content: center;
+  justify-items: center;
+  gap: 10px;
+  background:
+    repeating-radial-gradient(
+      circle at 50% 50%,
+      transparent 0 16px,
+      #ffd4af25 17px 18px
+    ),
+    #7c2131;
+}
+.xposter span {
+  font:
+    italic 46px "Instrument Serif",
+    serif;
+}
+.xgallery dialog {
+  margin: auto;
+  padding: 18px;
+  border-radius: 18px;
+  color: var(--text);
+  background: var(--surface);
+  width: min(92vw, 900px);
+  max-height: 92dvh;
+}
+.xgallery dialog::backdrop {
+  background: #160c10d9;
+}
+.xgallery dialog :is(video, img) {
+  width: 100%;
+  max-height: 65dvh;
+  object-fit: contain;
+  margin: 14px auto;
+  background: #211c1d;
+}
+.xextra summary {
+  cursor: pointer;
+  font-weight: 700;
+}
+.xar {
+  font-size: 18px;
+}
+.xar p,
+.xar .xtabs {
+  margin: 18px 0;
+}
+.xcontact {
+  max-width: 680px;
+  margin: auto;
+}
+.xcontact label {
+  display: grid;
+  margin: 14px 0;
+}
+.xcontact :is(input, textarea, select) {
+  background: var(--surface);
+  color: var(--text);
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  padding: 12px;
+  cursor: auto;
+  width: 100%;
+  font-size: 16px;
+}
+.xcontact button {
+  background: #701c2c;
+  color: white;
+  padding: 12px 24px;
+  border-radius: 32px;
+}
+[dir="rtl"]
+  :is(.amj-nav, .amj-hero, .xpublic, .card-promo, .amj-foot)
+  :is(h1, h2, h3, small, em, button, a, p, .amj-kicker) {
+  font-family: Tahoma, Arial, sans-serif;
+  letter-spacing: 0;
+  line-height: 1.5;
+  font-style: normal;
+}
+[dir="rtl"] .amj-story h1 {
+  font-size: clamp(40px, 5.3vw, 78px);
+  line-height: 1.18;
+}
+[dir="rtl"] .amj-story em {
+  font-size: 1em;
+}
+[dir="rtl"] .amj-foot .amj-logo {
+  margin-right: 0;
+  margin-left: auto;
+}
+[dir="rtl"] :is(.xcontrols, .amj-actions) svg {
+  transform: scaleX(-1);
+}
+[dir="rtl"] .xpublic select {
+  background-position: left 9px center;
+  padding-inline: 12px 32px;
+}
+[dir="rtl"] .xtrack span:before {
+  top: 26px;
+}
+@media (max-width: 960px) {
+  .xgrid {
+    grid-template-columns: 100%;
+  }
+  .xmap svg {
+    max-height: 395px;
+  }
+  .xmap {
+    padding: 36px 10px 20px;
+  }
+  .xpublic .xmap small {
+    font-size: 10px;
+  }
+  .xmap .xzoom {
+    top: 10px;
+    inset-inline-start: 10px;
+    font-size: 11px;
+    padding: 6px 10px;
+  }
+}
+@media (max-width: 600px) {
+  .site-six .amj-controls {
+    gap: 3px;
+    margin-inline-start: auto;
+  }
+  .site-six .amj-controls .amj-mode {
+    width: 34px;
+    padding: 6px;
+  }
+  .site-six .amj-controls .amj-join {
+    margin: 0;
+    padding: 10px;
+    font-size: 12px;
+  }
+  .site-six .amj-join svg {
+    display: none;
+  }
+  .site-six .amj-logo {
+    width: 58px;
+    height: 58px;
+  }
+  .site-six .amj-logo img {
+    width: 76px;
+    height: 76px;
+  }
+  .site-six .amj-controls .xlang {
+    font-size: 13px;
+    padding: 6px;
+  }
+  .site-six > div > button {
+    margin: 0;
+    padding: 6px;
+  }
+  .xpublic {
+    width: 93%;
+  }
+  .xpublic .xpublic {
+    width: 100%;
+  }
+  .xside {
+    padding: 16px;
+  }
+  .xstats {
+    font-size: 11px;
+    gap: 8px;
+  }
+  .xfilters {
+    display: grid;
+    grid-template-columns: 1fr 40px;
+    gap: 7px;
+  }
+  .xfilters select:first-child {
+    grid-column: 1/-1;
+  }
+  .xtiles {
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+  }
+  .xtiles button {
+    min-height: 195px;
+  }
+  .xtiles button > span {
+    padding: 12px;
+    font-size: 12px;
+  }
+  .xtiles button > span svg {
+    display: none;
+  }
+  .xmap svg {
+    margin-top: 12px;
+  }
+  .xheading {
+    margin-bottom: 18px;
+  }
+  .xcontrols {
+    gap: 6px;
+  }
+  .xpublic h3 {
+    font-size: 17px;
+  }
+  .xbetween {
+    gap: 6px;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .xpublic * {
+    animation: none !important;
+    transition: none !important;
+    scroll-behavior: auto;
+  }
+}
+
+.xpin {
+  position: absolute;
+  bottom: 16px;
+  inset-inline-end: 16px;
+  color: white;
+  background: #4e1122;
+  border: 1px solid #ffd9c873;
+  padding: 6px 14px;
+  border-radius: 22px;
+  font-size: 13px;
+  animation: amj-rise 0.35s ease-out;
+  pointer-events: none;
+}
+.xmap small {
+  pointer-events: none;
+}
+.xmap svg {
+  aspect-ratio: 524/486;
+}
+.xmap svg > g:not([role]) {
+  pointer-events: none;
+}
+@media (max-width: 600px) {
+  .xmap {
+    padding-bottom: 48px;
+  }
+  .xmap .xpin {
+    bottom: 8px;
+  }
+}
