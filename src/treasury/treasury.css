@@ -1,0 +1,155 @@
+.cash .ma-kpis b {
+  font-size: clamp(21px, 2vw, 30px);
+  line-height: 1.3;
+}
+.cash-panels {
+  display: grid;
+  grid-template-columns: 1.15fr 1fr;
+  gap: 18px;
+}
+.cash-panels .ma-panel {
+  margin: 0;
+}
+.cash .cash-part {
+  border-top: 1px solid var(--line);
+  padding: 17px 0;
+}
+.cash .cash-entry {
+  display: grid;
+  grid-template-columns: minmax(0, 1.6fr) minmax(0, 1fr) minmax(200px, auto);
+  gap: 16px;
+  align-items: center;
+  border-top: 1px solid var(--line);
+  padding: 20px 0;
+  margin-top: 12px;
+}
+.cash .cash-entry h3 {
+  margin: 6px 0;
+  font-size: 18px;
+}
+.cash .cash-entry p {
+  font-size: 13px;
+}
+.cash .cash-entry strong {
+  font-size: 18px;
+}
+.cash-entry[data-cancelled="true"] strong {
+  color: #766d6b;
+  text-decoration: line-through;
+}
+.cash-entry .ma-buttons {
+  justify-content: flex-end;
+}
+.cash .ma-buttons label {
+  min-width: 0;
+}
+.cash .ma-buttons input {
+  display: block;
+  margin-top: 8px;
+}
+.cash button:disabled {
+  opacity: 0.55;
+  cursor: default;
+}
+.cash-empty {
+  text-align: center;
+  padding: 30px 0;
+}
+.cash-empty svg {
+  display: inline;
+  color: var(--brand);
+}
+.cash-empty button,
+.cash dialog button.ma-primary,
+.cash .ma-panel p + .ma-primary {
+  margin-top: 15px;
+}
+.cash-chart,
+.cash-bars,
+.cash-key {
+  display: flex;
+  gap: 10px;
+  align-items: flex-end;
+  justify-content: center;
+}
+.cash-chart {
+  margin: 18px 0;
+  font-size: 12px;
+  text-align: center;
+}
+.cash-chart > div {
+  flex: 1;
+}
+.cash-bars {
+  gap: 4px;
+  height: 124px;
+  border-bottom: 1px solid var(--line);
+  background: linear-gradient(#eee9e9 1px, transparent 1px) 0 0/100% 33.33%;
+  margin-bottom: 7px;
+}
+.cash-bars i {
+  background: var(--brand);
+  display: block;
+  width: 26%;
+  max-width: 24px;
+  position: relative;
+  border-radius: 5px 5px 0 0;
+  transition: height 0.35s;
+}
+.cash-bars i:last-child,
+.cash-key span:last-child:before {
+  background: #99908f;
+}
+.cash-bars i:is(:hover, :focus):after {
+  content: attr(data-hint);
+  position: absolute;
+  bottom: 100%;
+  left: 50%;
+  transform: translateX(-50%);
+  white-space: nowrap;
+  padding: 8px;
+  color: white;
+  background: #33282b;
+  z-index: 3;
+  border-radius: 8px;
+  font-style: normal;
+}
+.cash-chart > div:first-child i:after {
+  left: 0 !important;
+  transform: none !important;
+}
+.cash-chart > div:last-child i:after {
+  right: 0;
+  left: auto !important;
+  transform: none !important;
+}
+.cash-key span:before {
+  content: "";
+  display: inline-block;
+  width: 10px;
+  height: 10px;
+  border-radius: 4px;
+  background: var(--brand);
+  margin-right: 6px;
+}
+.cash-key {
+  font-size: 13px;
+  gap: 18px;
+}
+@media (max-width: 900px) {
+  .cash-panels,
+  .cash .cash-entry {
+    grid-template-columns: 100%;
+  }
+  .cash-entry .ma-buttons {
+    justify-content: flex-start;
+  }
+  .cash-entry > button {
+    justify-self: start;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .cash-bars i {
+    transition: none;
+  }
+}

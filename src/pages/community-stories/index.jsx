@@ -25,12 +25,12 @@ const CommunityStories = () => {
     {
       id: 1,
       title: "De bénévole à coordinatrice : Mon parcours avec AMJ",
-      excerpt: "Comment une simple participation à un projet éducatif m'a menée à coordonner des missions internationales et à découvrir ma véritable passion pour l'humanitaire.",
-      fullContent: `Mon aventure avec AMJ a commencé il y a trois ans, lors d'une simple distribution de fournitures scolaires dans un quartier défavorisé de Paris. Je n'imaginais pas alors que cette journée changerait complètement ma trajectoire professionnelle et personnelle.\n\nAu début, j'étais juste une bénévole parmi d'autres, motivée par l'envie d'aider mais sans vraiment savoir comment m'y prendre. L'équipe AMJ m'a accueillie avec une bienveillance et un professionnalisme qui m'ont immédiatement mise à l'aise.\n\nAu fil des missions, j'ai découvert mes capacités d'organisation et de coordination. L'équipe m'a fait confiance pour prendre des responsabilités croissantes, et aujourd'hui, je coordonne des projets éducatifs qui touchent des centaines d'enfants.\n\nCe qui me frappe le plus chez AMJ, c'est cette capacité à révéler le potentiel de chacun. Nous ne sommes pas juste des exécutants, nous sommes des acteurs de changement, encouragés à innover et à proposer nos propres initiatives.`,
+      excerpt: "Comment une simple participation à un projet éducatif m'a menée à coordonner des missions locales et à découvrir ma véritable passion pour l'humanitaire.",
+      fullContent: `Mon aventure avec AMJ a commencé il y a trois ans, lors d'une simple distribution de fournitures scolaires dans un quartier défavorisé de Rabat. Je n'imaginais pas alors que cette journée changerait complètement ma trajectoire professionnelle et personnelle.\n\nAu début, j'étais juste une bénévole parmi d'autres, motivée par l'envie d'aider mais sans vraiment savoir comment m'y prendre. L'équipe AMJ m'a accueillie avec une bienveillance et un professionnalisme qui m'ont immédiatement mise à l'aise.\n\nAu fil des missions, j'ai découvert mes capacités d'organisation et de coordination. L'équipe m'a fait confiance pour prendre des responsabilités croissantes, et aujourd'hui, je coordonne des projets éducatifs qui touchent des centaines d'enfants.\n\nCe qui me frappe le plus chez AMJ, c'est cette capacité à révéler le potentiel de chacun. Nous ne sommes pas juste des exécutants, nous sommes des acteurs de changement, encouragés à innover et à proposer nos propres initiatives.`,
       author: "Marie Dubois",
       role: "volunteer",
       project: "Éducation pour Tous",
-      location: "Paris, France",
+      location: "Rabat, Maroc",
       date: "2025-07-25",
       readTime: 4,
       image: "https://images.unsplash.com/photo-1559027615-cd4628902d4a?w=600&h=400&fit=crop",
@@ -49,7 +49,7 @@ const CommunityStories = () => {
       author: "Ahmed Hassan",
       role: "beneficiary",
       project: "Soutien Scolaire",
-      location: "Marseille, France",
+      location: "Agadir, Maroc",
       date: "2025-07-20",
       readTime: 3,
       image: "https://images.unsplash.com/photo-1522202176988-66273c2fd55f?w=600&h=400&fit=crop",
@@ -68,7 +68,7 @@ const CommunityStories = () => {
       author: "Sophie Martin",
       role: "partner",
       project: "Insertion Professionnelle",
-      location: "Lyon, France",
+      location: "Fès, Maroc",
       date: "2025-07-18",
       readTime: 5,
       image: "https://images.unsplash.com/photo-1600880292203-757bb62b4baf?w=600&h=400&fit=crop",
@@ -82,16 +82,16 @@ const CommunityStories = () => {
     },
     {
       id: 4,
-      title: "Mission médicale au Sénégal : Une expérience transformatrice",
+      title: "Mission médicale au Maroc : Une expérience transformatrice",
       excerpt: "Trois semaines dans un dispensaire rural m\'ont appris plus sur la médecine et sur moi-même que des années d\'études. Récit d\'une mission qui marque à vie.",
       author: "Dr. Lucas Moreau",
       role: "volunteer",
       project: "Santé Communautaire",
-      location: "Dakar, Sénégal",
+      location: "Taroudant, Maroc",
       date: "2025-07-15",
       readTime: 6,
       image: "https://images.unsplash.com/photo-1576091160399-112ba8d25d1f?w=600&h=400&fit=crop",
-      tags: ["santé", "mission internationale", "médecine"],
+      tags: ["santé", "mission locale", "médecine"],
       impact: [
         { value: "500+", label: "Patients soignés" },
         { value: "3", label: "Semaines de mission" },
@@ -105,7 +105,7 @@ const CommunityStories = () => {
       author: "Fatima Benali",
       role: "volunteer",
       project: "Environnement",
-      location: "Toulouse, France",
+      location: "Oujda, Maroc",
       date: "2025-07-12",
       readTime: 4,
       image: "https://images.unsplash.com/photo-1416879595882-3373a0480b5b?w=600&h=400&fit=crop",
@@ -123,7 +123,7 @@ const CommunityStories = () => {
       author: "Jean-Pierre Durand",
       role: "beneficiary",
       project: "Insertion Professionnelle",
-      location: "Lille, France",
+      location: "Tanger, Maroc",
       date: "2025-07-10",
       readTime: 3,
       image: "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=600&h=400&fit=crop",
@@ -141,7 +141,7 @@ const CommunityStories = () => {
       author: "Prof. Catherine Leroy",
       role: "partner",
       project: "Éducation",
-      location: "Bordeaux, France",
+      location: "Marrakech, Maroc",
       date: "2025-07-08",
       readTime: 4,
       image: "https://images.unsplash.com/photo-1523240795612-9a054b0db644?w=600&h=400&fit=crop",
@@ -159,7 +159,7 @@ const CommunityStories = () => {
       author: "Marie-Claire Rousseau",
       role: "beneficiary",
       project: "Aide d\'Urgence",
-      location: "Alpes-Maritimes, France",
+      location: "Azilal, Maroc",
       date: "2025-07-05",
       readTime: 5,
       image: "https://images.unsplash.com/photo-1547036967-23d11aacaee0?w=600&h=400&fit=crop",
@@ -195,15 +195,15 @@ const CommunityStories = () => {
       author: "Aisha Diallo",
       role: "beneficiary",
       project: "Entrepreneuriat",
-      location: "Saint-Denis, France",
+      location: "Casablanca, Maroc",
       date: "2025-07-01",
       readTime: 4,
       image: "https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?w=600&h=400&fit=crop",
       tags: ["entrepreneuriat", "autonomisation", "création d\'emploi"],
       impact: [
         { value: "15", label: "Emplois créés" },
-        { value: "50k€", label: "CA annuel" },
-        { value: "3", label: "Pays clients" }
+        { value: "50 000 MAD", label: "CA annuel" },
+        { value: "3", label: "Villes desservies" }
       ]
     }
   ];
@@ -222,10 +222,11 @@ const CommunityStories = () => {
       community: allStories?.filter(s => s?.project?.toLowerCase()?.includes('communauté') || s?.project?.toLowerCase()?.includes('insertion'))?.length
     },
     location: {
-      france: allStories?.filter(s => s?.location?.includes('France'))?.length,
-      senegal: allStories?.filter(s => s?.location?.includes('Sénégal'))?.length,
-      morocco: allStories?.filter(s => s?.location?.includes('Maroc'))?.length,
-      other: allStories?.filter(s => !s?.location?.includes('France') && !s?.location?.includes('Sénégal') && !s?.location?.includes('Maroc'))?.length
+      ...allStories.reduce((counts,story)=>{
+        const city=story.location.split(',')[0];
+        counts[city]=(counts[city]||0)+1;
+        return counts;
+      },{})
     }
   };
 
@@ -273,20 +274,7 @@ const CommunityStories = () => {
 
     // Location filter
     if (activeFilters?.location?.length > 0) {
-      const locationMatch = activeFilters?.location?.some(filter => {
-        switch (filter) {
-          case 'france':
-            return story?.location?.includes('France');
-          case 'senegal':
-            return story?.location?.includes('Sénégal');
-          case 'morocco':
-            return story?.location?.includes('Maroc');
-          case 'other':
-            return !story?.location?.includes('France') && !story?.location?.includes('Sénégal') && !story?.location?.includes('Maroc');
-          default:
-            return false;
-        }
-      });
+      const locationMatch=activeFilters.location.includes(story.location.split(',')[0]);
       if (!locationMatch) return false;
     }
 
@@ -351,7 +339,7 @@ const CommunityStories = () => {
 
   return (
     <div className="min-h-screen bg-background">
-      <Header />
+      <Header /><div className="pt-20 text-center">Maroc · Témoignages de démonstration</div>
       {/* Hero Section */}
       <section className="pt-20 pb-12 bg-gradient-to-br from-primary/5 to-secondary/5">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -615,11 +603,11 @@ const CommunityStories = () => {
                 </li>
                 <li className="flex items-center">
                   <Icon name="Phone" size={16} className="mr-2" />
-                  +33 1 23 45 67 89
+                  AMJ Maroc
                 </li>
                 <li className="flex items-center">
                   <Icon name="MapPin" size={16} className="mr-2" />
-                  Paris, France
+                  Rabat, Maroc
                 </li>
               </ul>
             </div>

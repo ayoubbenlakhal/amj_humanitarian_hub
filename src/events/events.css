@@ -1,0 +1,101 @@
+.schedule {
+  display: grid;
+  grid-template-columns: minmax(340px, 1fr) minmax(0, 2fr);
+  gap: 24px;
+  align-items: start;
+}
+.month-grid {
+  display: grid;
+  grid-template-columns: repeat(7, minmax(0, 1fr));
+  text-align: center;
+  margin: 18px 0;
+  gap: 3px;
+  align-items: center;
+}
+.month-grid small {
+  padding: 9px 0;
+}
+.agenda .month-grid button {
+  position: relative;
+  padding: 11px 0;
+  border: 0;
+  background: #f8f6f5;
+}
+.agenda .month-grid button[aria-pressed="true"],
+.agenda button.session[aria-pressed="true"] {
+  background: var(--brand);
+  color: white;
+}
+.month-grid button[data-event="true"]:after {
+  position: absolute;
+  bottom: 4px;
+  width: 5px;
+  height: 5px;
+  border-radius: 50%;
+  background: currentColor;
+  content: "";
+}
+.agenda .month-grid button:hover {
+  box-shadow: inset 0 0 0 1px var(--brand);
+}
+.agenda .session {
+  display: block;
+  text-align: left;
+  width: 100%;
+  margin: 10px 0;
+  font-size: 13px;
+}
+.session b {
+  display: block;
+  font-size: 17px;
+  margin-top: 4px;
+}
+.agenda aside select {
+  width: 100%;
+}
+.agenda-details > h2 {
+  font-size: clamp(28px, 3vw, 40px);
+}
+.agenda-details p svg {
+  display: inline;
+}
+.agenda-details > .ma-buttons,
+.agenda-details .roster > p {
+  margin: 15px 0;
+}
+.roster,
+.guest {
+  margin-top: 22px;
+  padding-top: 20px;
+  border-top: 1px solid var(--line);
+}
+.roster progress {
+  margin-bottom: 20px;
+}
+.roster label,
+.roster input {
+  max-width: 100%;
+  min-width: 0;
+}
+.roster input[type="file"] {
+  display: block;
+}
+.roster .ma-tools {
+  margin: 0 0 16px;
+}
+.ma-empty {
+  display: grid;
+  justify-items: center;
+  padding: 65px 6px;
+  text-align: center;
+  gap: 15px;
+}
+@media (max-width: 920px) {
+  .schedule {
+    grid-template-columns: 100%;
+    gap: 0;
+  }
+  .agenda .month-grid button {
+    padding: 13px 0;
+  }
+}

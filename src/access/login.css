@@ -1,0 +1,200 @@
+.amj-access {
+  min-height: 100vh;
+  min-height: 100dvh;
+  display: grid;
+  grid-template-rows: auto 1fr;
+  background: var(--base);
+  color: var(--text);
+  font: 14px/1.55 var(--face);
+  padding: 24px 5% 48px;
+}
+.amj-access header,
+.amj-access header a,
+.amj-access aside p,
+.amj-access form div,
+.amj-access button {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.amj-access header {
+  justify-content: space-between;
+  font-weight: 700;
+}
+.amj-access header button {
+  background: var(--surface);
+  padding: 12px;
+  border-radius: 50%;
+}
+.amj-access section {
+  width: min(100%, 960px);
+  display: grid;
+  grid-template-columns: 46% 1fr;
+  place-self: center;
+  margin: 30px auto;
+  background: var(--surface);
+  border-radius: 28px;
+  box-shadow: 0 22px 70px #44111d12;
+  overflow: hidden;
+}
+.amj-access aside {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 48px;
+  padding: 44px;
+  color: white;
+  background:
+    repeating-radial-gradient(
+      ellipse at 115% 110%,
+      transparent 0 17px,
+      #ffffff0d 18px 19px,
+      transparent 20px 27px
+    ),
+    linear-gradient(145deg, #441017, #8a2331 65%, #671421);
+}
+.amj-access .amj-logo {
+  display: block;
+  width: 88px;
+  height: 88px;
+  border-radius: 22px;
+  background: white;
+  overflow: hidden;
+}
+.amj-access .amj-logo img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+.amj-access small {
+  font: 800 10px/1.4 var(--face);
+  letter-spacing: 0.16em;
+}
+.amj-access h1 {
+  color: white;
+  font: 800 clamp(36px, 4vw, 54px)/1.08 var(--face);
+  letter-spacing: -0.055em;
+  margin: 16px 0;
+}
+.amj-access em {
+  font:
+    italic 1.16em/1.05 "Instrument Serif",
+    serif;
+  letter-spacing: -0.02em;
+  color: #ffe2d8;
+}
+.amj-access form {
+  padding: clamp(32px, 5vw, 68px);
+  min-width: 0;
+}
+.amj-access form small,
+.amj-access [role="alert"] {
+  color: var(--accent);
+}
+.amj-access h2 {
+  font: 800 36px/1.2 var(--face);
+  letter-spacing: -0.05em;
+  color: var(--text);
+  margin: 12px 0 6px;
+}
+.amj-access form p {
+  color: var(--sub);
+}
+.amj-access form label {
+  display: block;
+  font-weight: 750;
+  margin: 24px 0 8px;
+}
+.amj-access form div {
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  padding: 0 14px;
+  color: var(--sub);
+}
+.amj-access form div:focus-within {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+.amj-access form input {
+  flex: 1;
+  min-width: 0;
+  width: 100%;
+  border: none;
+  box-shadow: none;
+  outline: none;
+  background: transparent;
+  color: var(--text);
+  font: inherit;
+  font-size: 16px;
+  padding: 14px 0;
+}
+.amj-access form div button {
+  padding: 12px 0 12px 6px;
+}
+.amj-access form > button {
+  margin: 26px 0 14px;
+  width: 100%;
+  justify-content: center;
+  background: #811e2c;
+  color: white;
+  padding: 15px;
+  border-radius: 12px;
+  font-weight: 800;
+  transition: background 0.2s;
+}
+.amj-access form > button:hover {
+  background: #611421;
+}
+.amj-access form > button:disabled {
+  opacity: 0.65;
+}
+.amj-access .timeout {
+  font-size: 12px;
+  text-align: center;
+}
+.amj-access form [role="alert"] {
+  margin-top: 16px;
+  color: var(--accent);
+  font-weight: 700;
+}
+@media (max-width: 760px) {
+  .amj-access {
+    padding: 14px 4%;
+  }
+  .amj-access section {
+    grid-template-columns: 1fr;
+    max-width: 480px;
+    margin: 18px auto;
+  }
+  .amj-access aside {
+    padding: 20px;
+    flex-direction: row;
+    align-items: center;
+    justify-content: flex-start;
+    gap: 16px;
+  }
+  .amj-access aside p,
+  .amj-access aside small {
+    display: none;
+  }
+  .amj-access .amj-logo {
+    width: 62px;
+    height: 62px;
+    border-radius: 14px;
+  }
+  .amj-access h1 {
+    font-size: 24px;
+    margin: 0;
+  }
+  .amj-access form {
+    padding: 26px 22px;
+  }
+  .amj-access h2 {
+    font-size: 30px;
+  }
+  .desk-top b {
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+}
